@@ -1,0 +1,45 @@
+.badge{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(255,255,255,.18);
+  background: rgba(255,255,255,.06);
+  color: rgba(255,255,255,.92);
+  font-size: 12.5px;
+  line-height: 1;
+  white-space: nowrap;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+
+.badge:hover{
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(0,0,0,.22);
+}
+
+.badge.status-completed{
+  border-color: rgba(34,197,94,.35);
+  background: rgba(34,197,94,.14);
+}
+
+.badge.status-pending{
+  border-color: rgba(245,158,11,.35);
+  background: rgba(245,158,11,.14);
+}
+
+.badge.priority-high{
+  border-color: rgba(239,68,68,.35);
+  background: rgba(239,68,68,.14);
+}
+
+.badge.priority-medium{
+  border-color: rgba(59,130,246,.35);
+  background: rgba(59,130,246,.14);
+}
+
+.badge.priority-low{
+  border-color: rgba(16,185,129,.35);
+  background: rgba(16,185,129,.14);
+}
+

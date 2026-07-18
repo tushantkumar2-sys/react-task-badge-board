@@ -1,0 +1,112 @@
+.navHeader{
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  backdrop-filter: blur(12px);
+  background: linear-gradient(180deg, rgba(10,15,33,.68), rgba(10,15,33,.42));
+  border-bottom: 1px solid rgba(255,255,255,.12);
+}
+
+.navInner{
+  width: min(1120px, 92vw);
+  margin: 0 auto;
+  padding: 12px 0;
+  display:flex;
+  align-items:center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.brand{
+  display:flex;
+  align-items:center;
+  gap: 10px;
+}
+
+.brandLogoFallback{
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,.16);
+  box-shadow: 0 12px 35px rgba(0,0,0,.25);
+  background: radial-gradient(circle at 30% 25%, rgba(110,231,255,.9), transparent 55%),
+              radial-gradient(circle at 70% 60%, rgba(167,139,250,.85), transparent 50%),
+              rgba(255,255,255,.06);
+}
+
+
+.brandText{
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.navLinks{
+  display:flex;
+  align-items:center;
+  gap: 18px;
+}
+
+.navLink{
+  color: rgba(255,255,255,.85);
+  padding: 8px 10px;
+  border-radius: 12px;
+  border: 1px solid transparent;
+  transition: background .15s ease, border-color .15s ease, transform .15s ease;
+}
+
+.navLink:hover{
+  background: rgba(255,255,255,.08);
+  border-color: rgba(255,255,255,.14);
+  transform: translateY(-1px);
+}
+
+.hamburger{
+  display:none;
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,.16);
+  background: rgba(255,255,255,.06);
+  cursor:pointer;
+  align-items:center;
+  justify-content:center;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.hamburger span{
+  width: 18px;
+  height: 2px;
+  background: rgba(255,255,255,.9);
+  border-radius: 2px;
+  transition: transform .18s ease, opacity .18s ease;
+}
+
+.hamburger.open span:nth-child(1){ transform: translateY(8px) rotate(45deg); }
+.hamburger.open span:nth-child(2){ opacity: 0; }
+.hamburger.open span:nth-child(3){ transform: translateY(-8px) rotate(-45deg); }
+
+@media (max-width: 820px){
+  .navLinks{
+    position: absolute;
+    top: 68px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(520px, 92vw);
+    padding: 14px;
+    border-radius: 18px;
+    background: rgba(10,15,33,.72);
+    border: 1px solid rgba(255,255,255,.14);
+    box-shadow: 0 28px 70px rgba(0,0,0,.35);
+    display:none;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .navLinks.open{ display:flex; }
+
+  .navLink{ width:100%; }
+
+  .hamburger{ display:flex; }
+}
+

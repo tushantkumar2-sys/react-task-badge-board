@@ -1,0 +1,60 @@
+.taskCard{
+  position: relative;
+  border-radius: var(--radius);
+background:
+    radial-gradient(900px 220px at 20% 0%, rgba(110,231,255,.14), transparent 55%),
+    radial-gradient(700px 220px at 100% 10%, rgba(167,139,250,.16), transparent 50%),
+    linear-gradient(180deg, rgba(255,255,255,.09), rgba(255,255,255,.05));
+  border: 1px solid rgba(255,255,255,.14);
+  box-shadow: 0 20px 60px rgba(0,0,0,.18);
+  overflow:hidden;
+  padding: 16px;
+  min-height: 168px;
+  display:flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: transform .18s ease, border-color .18s ease, background .18s ease;
+}
+
+.taskCard:hover{
+  transform: translateY(-3px);
+  border-color: rgba(255,255,255,.24);
+  background: linear-gradient(180deg, rgba(255,255,255,.10), rgba(255,255,255,.06));
+}
+
+.taskTop{ display:flex; flex-direction: column; gap: 10px; }
+
+.taskTitle{
+  margin: 0;
+  font-size: 16px;
+  letter-spacing: -0.01em;
+  line-height: 1.25;
+}
+
+.badgesRow{ display:flex; flex-wrap: wrap; gap: 8px; }
+
+.taskDesc{
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.55;
+  font-size: 13.5px;
+  flex: 1;
+}
+
+.taskFooter{
+  display:flex;
+  justify-content: flex-end;
+  align-items:center;
+  height: 10px;
+}
+
+.taskGlow{
+  width: 86px;
+  height: 10px;
+  border-radius: 999px;
+  background: radial-gradient(circle at 20% 50%, rgba(110,231,255,.35), transparent 60%),
+              radial-gradient(circle at 70% 50%, rgba(167,139,250,.35), transparent 55%);
+  opacity: .9;
+  filter: blur(2px);
+}
+
